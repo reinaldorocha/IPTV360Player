@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "kind": "iptv360player-app",
+  "build": 1,
+  "version": "0.1.0",
+  "url": "https://github.com/reinaldorocha/IPTV360Player/releases/download/v0.1.0/IPTV360Player.xex",
+  "size": 13291520,
+  "sha256": "8a99ac3d595fad7b197b71bc1385523500117138ec45d01d7fd731e0d3b0f60c",
+  "notes": {
+    "en": "Initial-Xbox-360-release",
+    "pt": "Versao-inicial-Xbox-360"
+  }
+}
