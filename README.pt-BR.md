@@ -6,7 +6,15 @@ O repositório público distribui atualmente os binários do aplicativo. O códi
 
 ## Capturas de tela
 
-As capturas anteriores foram removidas porque mostravam uma interface antiga e dados de demonstração. Novas imagens serão adicionadas depois que for possível capturar as telas atuais do Xbox 360 com um catálogo de provedor carregado. Nenhuma captura ou arquivo do repositório inclui credenciais de conta.
+Estas capturas atuais mostram a tela inicial, TV ao vivo com guia de programação e detalhes de filmes e séries.
+
+| Início | TV ao vivo e guia |
+| --- | --- |
+| ![Tela inicial](screenshots/xbox360/home.png) | ![Lista de canais e guia](screenshots/xbox360/tv-guide.png) |
+
+| Detalhes do filme | Série, temporada e episódios |
+| --- | --- |
+| ![Detalhes do filme](screenshots/xbox360/movie-details.png) | ![Detalhes da série com temporada e episódios](screenshots/xbox360/series-details.png) |
 
 [English](README.md)
 

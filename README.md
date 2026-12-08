@@ -6,7 +6,15 @@ The public repository currently distributes application binaries. The source cod
 
 ## Screenshots
 
-The previous screenshots were removed because they showed an outdated interface and sample data. New screenshots will be added after the current Xbox 360 screens can be captured with a working provider catalog. No account credentials are included in screenshots or repository files.
+These current interface screenshots show the home screen, live TV with its programme guide, and movie and series details.
+
+| Home | Live TV and guide |
+| --- | --- |
+| ![Home screen](screenshots/xbox360/home.png) | ![Live TV channel list and guide](screenshots/xbox360/tv-guide.png) |
+
+| Movie details | Series, season, and episodes |
+| --- | --- |
+| ![Movie details](screenshots/xbox360/movie-details.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) |
 
 [Português (Brasil)](README.pt-BR.md)
 
