@@ -1,13 +1,13 @@
 {
   "schema": 1,
   "kind": "iptv360player-app",
-  "build": 2,
-  "version": "0.1.1",
-  "url": "https://raw.githubusercontent.com/reinaldorocha/IPTV360Player/rules/IPTV360Player-0.1.1.xex",
+  "build": 3,
+  "version": "0.1.2",
+  "url": "https://raw.githubusercontent.com/reinaldorocha/IPTV360Player/rules/IPTV360Player-0.1.2.xex",
   "size": 13017088,
-  "sha256": "104071c6fa99b59cc076dadb92edba0d525aba2028c2b912c94d10917514b9c2",
+  "sha256": "acba6efebd56aa81cd48a955fbaa43def7fd791870355fd06de921bb91ed4d8c",
   "notes": {
-    "en": "Maintenance release with updater artifact hosted separately from the single-download package.",
-    "pt": "Versao de manutencao com o arquivo do atualizador hospedado separadamente do pacote de download."
+    "en": "Fixes startup when applying the previous update; includes the matching updater rules decoder.",
+    "pt": "Corrige a inicializacao apos a atualizacao anterior e inclui o decoder de regras correspondente."
   }
 }
