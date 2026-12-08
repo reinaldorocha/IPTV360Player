@@ -1,4 +1,4 @@
-[Portugu?s (Brasil)](README.md)
+[Português (Brasil)](README.md)
 
 # IPTV360Player
 
@@ -8,15 +8,23 @@ The public repository currently distributes application binaries. The source cod
 
 ## Screenshots
 
-These current interface screenshots show the home screen, live TV with its programme guide, and movie and series details.
+The screenshots below show the current IPTV360Player interface in dark theme. Catalog entries and titles are fictional and were supplied by a local demo server; no provider account or credentials appear in the images.
 
-| Home | Live TV and guide |
-| --- | --- |
-| ![Home screen](screenshots/xbox360/home.png) | ![Live TV channel list and guide](screenshots/xbox360/tv-guide.png) |
+| Home | Settings | IPTV account |
+| --- | --- | --- |
+| ![Home screen](screenshots/xbox360/home.png) | ![Settings](screenshots/xbox360/settings.png) | ![IPTV account setup](screenshots/xbox360/account-setup.png) |
 
-| Movie details | Series, season, and episodes |
-| --- | --- |
-| ![Movie details](screenshots/xbox360/movie-details.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) |
+| TV categories | TV channels and guide | Search |
+| --- | --- | --- |
+| ![TV categories](screenshots/xbox360/tv-categories.png) | ![Channel list and programme guide](screenshots/xbox360/tv-guide.png) | ![Search](screenshots/xbox360/search.png) |
+
+| Movie categories | Movie catalogue | Movie details |
+| --- | --- | --- |
+| ![Movie categories](screenshots/xbox360/movie-categories.png) | ![Movie catalogue](screenshots/xbox360/movie-list.png) | ![Movie details](screenshots/xbox360/movie-details.png) |
+
+| Series categories | Series, seasons, and episodes | Favorites |
+| --- | --- | --- |
+| ![Series categories](screenshots/xbox360/series-categories.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) | ![Favorites screen](screenshots/xbox360/favorites.png) |
 
 [Português (Brasil)](README.pt-BR.md)
 

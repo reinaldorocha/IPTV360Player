@@ -8,15 +8,23 @@ O repositório público distribui atualmente os binários do aplicativo. O códi
 
 ## Capturas de tela
 
-Estas capturas atuais mostram a tela inicial, TV ao vivo com guia de programação e detalhes de filmes e séries.
+As imagens abaixo mostram telas do IPTV360Player na versão atual, todas com o tema escuro. O catálogo e os textos de conteúdo são fictícios e foram carregados por um servidor local de demonstração; nenhuma conta ou credencial de provedor aparece nas capturas.
 
-| Início | TV ao vivo e guia |
-| --- | --- |
-| ![Tela inicial](screenshots/xbox360/home.png) | ![Lista de canais e guia](screenshots/xbox360/tv-guide.png) |
+| Início | Configurações | Conta IPTV |
+| --- | --- | --- |
+| ![Tela inicial](screenshots/xbox360/home.png) | ![Configurações](screenshots/xbox360/settings.png) | ![Cadastro de uma conta IPTV](screenshots/xbox360/account-setup.png) |
 
-| Detalhes do filme | Série, temporada e episódios |
-| --- | --- |
-| ![Detalhes do filme](screenshots/xbox360/movie-details.png) | ![Detalhes da série com temporada e episódios](screenshots/xbox360/series-details.png) |
+| TV: categorias | TV: canais e guia | Busca |
+| --- | --- | --- |
+| ![Categorias de TV](screenshots/xbox360/tv-categories.png) | ![Lista de canais e guia de programação](screenshots/xbox360/tv-guide.png) | ![Busca](screenshots/xbox360/search.png) |
+
+| Filmes: categorias | Filmes: catálogo | Detalhes do filme |
+| --- | --- | --- |
+| ![Categorias de filmes](screenshots/xbox360/movie-categories.png) | ![Catálogo de filmes](screenshots/xbox360/movie-list.png) | ![Detalhes do filme](screenshots/xbox360/movie-details.png) |
+
+| Séries: categorias | Detalhes da série, temporadas e episódios | Favoritos |
+| --- | --- | --- |
+| ![Categorias de séries](screenshots/xbox360/series-categories.png) | ![Detalhes da série com temporadas e episódios](screenshots/xbox360/series-details.png) | ![Tela de favoritos](screenshots/xbox360/favorites.png) |
 
 
 ## Recursos
