@@ -8,23 +8,23 @@ O repositório público distribui atualmente os binários do aplicativo. O códi
 
 ## Capturas de tela
 
-As imagens abaixo mostram telas do IPTV360Player na versão atual, todas com o tema escuro. O catálogo e os textos de conteúdo são fictícios e foram carregados por um servidor local de demonstração; nenhuma conta ou credencial de provedor aparece nas capturas.
+As capturas abaixo mostram telas da versão atual do IPTV360Player, todas com o tema escuro. Os catálogos, títulos, capas, sinopses e programação exibidos vieram de uma conta real de provedor. As credenciais da conta não aparecem nas imagens.
 
-| Início | Configurações | Conta IPTV |
+| Início | Configurações | Favoritos |
 | --- | --- | --- |
-| ![Tela inicial](screenshots/xbox360/home.png) | ![Configurações](screenshots/xbox360/settings.png) | ![Cadastro de uma conta IPTV](screenshots/xbox360/account-setup.png) |
+| ![Tela inicial](screenshots/xbox360/home.png) | ![Configurações](screenshots/xbox360/settings.png) | ![Favoritos com capa real](screenshots/xbox360/favorites.png) |
 
-| TV: categorias | TV: canais e guia | Busca |
+| TV: categorias | TV: canais e guia | Filmes: categorias |
 | --- | --- | --- |
-| ![Categorias de TV](screenshots/xbox360/tv-categories.png) | ![Lista de canais e guia de programação](screenshots/xbox360/tv-guide.png) | ![Busca](screenshots/xbox360/search.png) |
+| ![Categorias de TV](screenshots/xbox360/tv-categories.png) | ![Lista de canais e guia de programação](screenshots/xbox360/tv-guide.png) | ![Categorias de filmes](screenshots/xbox360/movie-categories.png) |
 
-| Filmes: categorias | Filmes: catálogo | Detalhes do filme |
+| Filmes: catálogo | Detalhes do filme | Séries: categorias |
 | --- | --- | --- |
-| ![Categorias de filmes](screenshots/xbox360/movie-categories.png) | ![Catálogo de filmes](screenshots/xbox360/movie-list.png) | ![Detalhes do filme](screenshots/xbox360/movie-details.png) |
+| ![Catálogo de filmes](screenshots/xbox360/movie-list.png) | ![Detalhes do filme](screenshots/xbox360/movie-details.png) | ![Categorias de séries](screenshots/xbox360/series-categories.png) |
 
-| Séries: categorias | Detalhes da série, temporadas e episódios | Favoritos |
-| --- | --- | --- |
-| ![Categorias de séries](screenshots/xbox360/series-categories.png) | ![Detalhes da série com temporadas e episódios](screenshots/xbox360/series-details.png) | ![Tela de favoritos](screenshots/xbox360/favorites.png) |
+| Séries: catálogo | Detalhes da série, temporadas e episódios |
+| --- | --- |
+| ![Catálogo de séries](screenshots/xbox360/series-list.png) | ![Detalhes da série com temporadas e episódios](screenshots/xbox360/series-details.png) |
 
 
 ## Recursos

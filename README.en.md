@@ -8,23 +8,23 @@ The public repository currently distributes application binaries. The source cod
 
 ## Screenshots
 
-The screenshots below show the current IPTV360Player interface in dark theme. Catalog entries and titles are fictional and were supplied by a local demo server; no provider account or credentials appear in the images.
+The screenshots below show the current IPTV360Player interface in dark theme. The catalog entries, titles, artwork, summaries, and programme guide came from a real provider account. The account credentials are not visible in the images.
 
-| Home | Settings | IPTV account |
+| Home | Settings | Favorites |
 | --- | --- | --- |
-| ![Home screen](screenshots/xbox360/home.png) | ![Settings](screenshots/xbox360/settings.png) | ![IPTV account setup](screenshots/xbox360/account-setup.png) |
+| ![Home screen](screenshots/xbox360/home.png) | ![Settings](screenshots/xbox360/settings.png) | ![Favorites with real artwork](screenshots/xbox360/favorites.png) |
 
-| TV categories | TV channels and guide | Search |
+| TV categories | TV channels and guide | Movie categories |
 | --- | --- | --- |
-| ![TV categories](screenshots/xbox360/tv-categories.png) | ![Channel list and programme guide](screenshots/xbox360/tv-guide.png) | ![Search](screenshots/xbox360/search.png) |
+| ![TV categories](screenshots/xbox360/tv-categories.png) | ![Channel list and programme guide](screenshots/xbox360/tv-guide.png) | ![Movie categories](screenshots/xbox360/movie-categories.png) |
 
-| Movie categories | Movie catalogue | Movie details |
+| Movie catalogue | Movie details | Series categories |
 | --- | --- | --- |
-| ![Movie categories](screenshots/xbox360/movie-categories.png) | ![Movie catalogue](screenshots/xbox360/movie-list.png) | ![Movie details](screenshots/xbox360/movie-details.png) |
+| ![Movie catalogue](screenshots/xbox360/movie-list.png) | ![Movie details](screenshots/xbox360/movie-details.png) | ![Series categories](screenshots/xbox360/series-categories.png) |
 
-| Series categories | Series, seasons, and episodes | Favorites |
-| --- | --- | --- |
-| ![Series categories](screenshots/xbox360/series-categories.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) | ![Favorites screen](screenshots/xbox360/favorites.png) |
+| Series catalogue | Series, seasons, and episodes |
+| --- | --- |
+| ![Series catalogue](screenshots/xbox360/series-list.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) |
 
 [Português (Brasil)](README.pt-BR.md)
 
