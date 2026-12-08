@@ -3,11 +3,11 @@
   "kind": "iptv360player-app",
   "build": 2,
   "version": "0.1.1",
-  "url": "https://github.com/reinaldorocha/IPTV360Player/releases/download/v0.1.1/IPTV360Player.xex",
+  "url": "https://raw.githubusercontent.com/reinaldorocha/IPTV360Player/rules/IPTV360Player-0.1.1.xex",
   "size": 13017088,
   "sha256": "104071c6fa99b59cc076dadb92edba0d525aba2028c2b912c94d10917514b9c2",
   "notes": {
-    "en": "Maintenance release with sanitized updater rules and Aurora cover art.",
-    "pt": "Versao de manutencao com regras do atualizador limpas e capa para Aurora."
+    "en": "Maintenance release with updater artifact hosted separately from the single-download package.",
+    "pt": "Versao de manutencao com o arquivo do atualizador hospedado separadamente do pacote de download."
   }
 }
