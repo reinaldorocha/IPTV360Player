@@ -1,85 +1,86 @@
+[English](README.en.md)
+
 # IPTV360Player
 
-**IPTV360Player is an IPTV application developed for Xbox 360.** It lets users connect their own Xtream Codes account or M3U playlist to browse and play live TV, movies, and series. The application does not provide channels or media.
+**O IPTV360Player é um aplicativo de IPTV desenvolvido para Xbox 360.** Ele permite conectar uma conta Xtream Codes ou uma lista M3U do próprio usuário para navegar e reproduzir TV ao vivo, filmes e séries. O aplicativo não fornece canais nem mídia.
 
-The public repository currently distributes application binaries. The source code is planned for a future publication.
+O repositório público distribui atualmente os binários do aplicativo. O código-fonte está planejado para uma publicação futura.
 
-## Screenshots
+## Capturas de tela
 
-These current interface screenshots show the home screen, live TV with its programme guide, and movie and series details.
+Estas capturas atuais mostram a tela inicial, TV ao vivo com guia de programação e detalhes de filmes e séries.
 
-| Home | Live TV and guide |
+| Início | TV ao vivo e guia |
 | --- | --- |
-| ![Home screen](screenshots/xbox360/home.png) | ![Live TV channel list and guide](screenshots/xbox360/tv-guide.png) |
+| ![Tela inicial](screenshots/xbox360/home.png) | ![Lista de canais e guia](screenshots/xbox360/tv-guide.png) |
 
-| Movie details | Series, season, and episodes |
+| Detalhes do filme | Série, temporada e episódios |
 | --- | --- |
-| ![Movie details](screenshots/xbox360/movie-details.png) | ![Series details with seasons and episodes](screenshots/xbox360/series-details.png) |
+| ![Detalhes do filme](screenshots/xbox360/movie-details.png) | ![Detalhes da série com temporada e episódios](screenshots/xbox360/series-details.png) |
 
-[Português (Brasil)](README.pt-BR.md)
 
-## Features
+## Recursos
 
-- Connect with a user-provided Xtream Codes account or M3U playlist.
-- Keep multiple local profiles and choose which account to use.
-- Browse live TV, movies, and series by category.
-- Show poster artwork and available provider metadata, including backdrops, summaries, cast, seasons, and episodes.
-- Display a live programme guide when the provider supplies compatible EPG data.
-- Save favorites and search within the selected category.
-- Use parental controls, light or dark theme, accent color, and layout preferences.
-- Play supported streams through FFmpeg. Compatibility depends on the provider, network, media format, and Xbox 360 hardware.
-- Verify signed application updates before installing them.
+- Conexão com uma conta Xtream Codes ou lista M3U fornecida pelo usuário.
+- Vários perfis locais, com opção de escolher qual conta usar.
+- Navegação por categorias de TV ao vivo, filmes e séries.
+- Capas e metadados disponíveis do provedor, incluindo backdrop, sinopse, elenco, temporadas e episódios.
+- Guia de programação ao vivo quando o provedor oferece dados EPG compatíveis.
+- Favoritos e busca dentro da categoria selecionada.
+- Controle parental, tema claro ou escuro, cor de destaque e preferências de layout.
+- Reprodução de streams compatíveis pelo FFmpeg. A compatibilidade depende do provedor, da rede, do formato de mídia e do hardware do Xbox 360.
+- Verificação de atualizações assinadas antes da instalação.
 
-Provider metadata is optional and varies. If artwork, descriptions, cast, episode data, or EPG are missing, the application cannot invent them. M3U playlists usually expose less structured metadata than Xtream.
+Os metadados variam entre provedores. Se não houver capa, descrição, elenco, dados de episódios ou EPG, o aplicativo não inventa essas informações. Listas M3U geralmente oferecem metadados menos estruturados que Xtream.
 
-## Languages
+## Idiomas
 
-The interface includes English, Brazilian Portuguese, and Spanish. Arabic is partially translated; strings without an Arabic translation fall back to English.
+A interface está disponível em inglês, português do Brasil e espanhol. O árabe tem tradução parcial; textos sem tradução para árabe usam inglês.
 
-## Download and installation
+## Download e instalação
 
-1. Visit [Releases](https://github.com/reinaldorocha/IPTV360Player/releases) and download the Xbox 360 package.
-2. Extract the package to writable Xbox storage.
-3. In Aurora, launch `default.xex` and keep the launcher, application XEX, and package files together.
-4. In **Settings → Account**, add an Xtream account or M3U playlist, then select it to connect.
-5. Follow the release notes for the package-specific installation details.
+1. Acesse [Releases](https://github.com/reinaldorocha/IPTV360Player/releases) e baixe o pacote para Xbox 360.
+2. Extraia o pacote em um armazenamento gravável do Xbox.
+3. No Aurora, execute `default.xex` e mantenha juntos o launcher, o XEX principal e os arquivos do pacote.
+4. Em **Configurações → Conta**, adicione uma conta Xtream ou uma lista M3U e selecione-a para conectar.
+5. Consulte as instruções da release para os detalhes de instalação do pacote.
 
-The release assets may include the application XEX, launcher, Aurora cover art, and SHA-256 checksums.
+Os arquivos da release podem incluir o XEX do aplicativo, o launcher, a capa do Aurora e hashes SHA-256.
 
-## How it works
+## Como funciona
 
-1. The account screen saves the playlist type and connection details in a local profile.
-2. Xtream mode authenticates with the provider API and loads live, movie, and series catalogs as the user navigates. M3U mode reads the supplied playlist and its entries.
-3. The application loads artwork, available metadata, and guide information from the provider when those endpoints are supported.
-4. For playback, it builds the selected stream URL and uses FFmpeg to demultiplex and decode supported media. The Xbox rendering and audio paths present the output.
-5. The Xbox launcher checks signed update metadata. The application verifies the signature and package digest before accepting an update.
+1. A tela de conta salva localmente o tipo de lista e os dados de conexão.
+2. O modo Xtream autentica na API do provedor e carrega os catálogos de TV ao vivo, filmes e séries conforme a navegação. O modo M3U interpreta a lista e suas entradas.
+3. Capas, metadados e programação são obtidos do provedor quando os endpoints correspondentes estão disponíveis.
+4. Ao iniciar a reprodução, o aplicativo monta a URL do stream selecionado e usa o FFmpeg para demultiplexar e decodificar formatos compatíveis. Os caminhos de vídeo e áudio do Xbox apresentam o resultado.
+5. O launcher do Xbox consulta metadados de atualização assinados. O aplicativo valida a assinatura e o hash do pacote antes de aceitar uma atualização.
 
-**Credential storage:** saved provider credentials on Xbox 360 are stored locally without encryption. A provider using plain HTTP does not encrypt credentials or stream traffic. Use only provider addresses and networks you trust. IPTV360Player does not proxy or supply IPTV service.
+**Armazenamento de credenciais:** no Xbox 360, os dados salvos do provedor ficam localmente sem criptografia. Um provedor que usa HTTP simples não criptografa credenciais nem o tráfego de mídia. Use apenas endereços e redes em que confia. O IPTV360Player não intermedeia nem fornece serviço IPTV.
 
-## Development foundation
+## Base de desenvolvimento
 
-The project was adapted from [Tube360](https://github.com/revive360/tube360), an independent Xbox 360 media-player project. IPTV360Player replaces its product navigation and catalog flow with IPTV account, playlist, and provider features.
+O projeto foi adaptado do [Tube360](https://github.com/revive360/tube360), um projeto independente de reprodução de mídia para Xbox 360. O IPTV360Player substitui a navegação e o catálogo originais por recursos para contas, listas e provedores IPTV.
 
-The development code uses C++20 and CMake. The Xbox 360 build relies on community toolchain components:
+O código de desenvolvimento usa C++20 e CMake. A compilação para Xbox 360 utiliza componentes comunitários:
 
-- [XSDK](https://github.com/xenosworks/xsdk) — Xbox 360 homebrew SDK and PowerPC toolchain.
-- [vulkan4xenon](https://github.com/xenosworks/vulkan4xenon) — Vulkan implementation for Xenon.
-- [SDL-xenon](https://github.com/xenosworks/SDL-xenon) — SDL port for Xbox 360.
-- [FFmpeg](https://ffmpeg.org/) — media demuxing and decoding.
-- [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) and [curl](https://curl.se/) — HTTP/TLS transport components.
+- [XSDK](https://github.com/xenosworks/xsdk) — SDK homebrew e toolchain PowerPC para Xbox 360.
+- [vulkan4xenon](https://github.com/xenosworks/vulkan4xenon) — implementação Vulkan para Xenon.
+- [SDL-xenon](https://github.com/xenosworks/SDL-xenon) — versão do SDL para Xbox 360.
+- [FFmpeg](https://ffmpeg.org/) — demultiplexação e decodificação de mídia.
+- [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) e [curl](https://curl.se/) — componentes de transporte HTTP/TLS.
 
-The project also uses third-party libraries, fonts, and icons. Their licenses and notices must accompany the corresponding distribution. The public repository does not currently include application source code.
+O projeto também usa bibliotecas, fontes e ícones de terceiros. As licenças e os avisos correspondentes devem acompanhar cada distribuição. O repositório público ainda não contém o código-fonte do aplicativo.
 
-## Limitations
+## Limitações
 
-- Provider behavior differs; requests may be rejected or throttled, and metadata may be absent.
-- EPG and artwork require provider data and network access.
-- M3U playlists may not contain structured category, season, or episode metadata.
-- Playback depends on stream compatibility and Xbox 360 hardware limits.
-- Application source is not yet included in this repository.
+- Os provedores têm comportamentos diferentes; podem rejeitar ou limitar solicitações e omitir metadados.
+- EPG e capas dependem dos dados do provedor e do acesso à rede.
+- Listas M3U podem não conter metadados estruturados de categorias, temporadas ou episódios.
+- A reprodução depende da compatibilidade do stream e dos limites do hardware do Xbox 360.
+- O código-fonte do aplicativo ainda não está neste repositório.
 
 ## Links
 
-- [Releases and downloads](https://github.com/reinaldorocha/IPTV360Player/releases)
-- [Issues](https://github.com/reinaldorocha/IPTV360Player/issues)
-- [Project description](https://github.com/reinaldorocha/IPTV360Player)
+- [Releases e downloads](https://github.com/reinaldorocha/IPTV360Player/releases)
+- [Problemas e sugestões](https://github.com/reinaldorocha/IPTV360Player/issues)
+- [Descrição do projeto](https://github.com/reinaldorocha/IPTV360Player)
